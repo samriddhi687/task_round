@@ -2,9 +2,7 @@
 
 # HerTech Hub
 
-\### Women in Tech Learning and Mentorship Hub
-
-
+### Women in Tech Learning and Mentorship Hub
 
 HerTech Hub is a platform designed to help women explore technology, access beginner-friendly learning resources, and connect with mentors.
 
