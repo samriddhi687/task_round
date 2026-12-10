@@ -65,29 +65,15 @@ HerTech Hub aims to address common barriers faced by women entering technology:
 4. Conduct monthly mentorship sessions and beginner workshops.
 5. Collect anonymous feedback to improve the platform.
 
+## Current Limitations
+- The current MVP uses localStorage rather than a shared backend database.
+- Mentor profiles and learning resources include demonstration data.
+- Request status changes are stored locally in the browser.
 
-
-\## Current Limitations
-
-
-
-\- The current MVP uses localStorage rather than a shared backend database.
-
-\- Mentor profiles and learning resources include demonstration data.
-
-\- Request status changes are stored locally in the browser.
-
-
-
-\## Future Improvements
-
-
-
-\- User authentication and role-based access.
-
-\- Shared database and backend integration.
-
-\- Real mentor registration and availability management.
+## Future Improvements
+- User authentication and role-based access.
+- Shared database and backend integration.
+- Real mentor registration and availability management.
 
 \- Anonymous session feedback and analytics.
 
