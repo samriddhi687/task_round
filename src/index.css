@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  background: #faf9f7;
+  color: #292524;
+}
+
+button, a, input, select, textarea {
+  font: inherit;
+}
