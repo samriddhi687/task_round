@@ -1,6 +1,6 @@
 # 
 
-\# HerTech Hub
+# HerTech Hub
 
 \### Women in Tech Learning and Mentorship Hub
 
