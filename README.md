@@ -7,77 +7,33 @@ HerTech Hub is a platform designed to help women explore technology, access begi
 ## Features
 **Learner Onboarding:** Users select their technical interests, experience level, and learning goals.
 -**Personalised Learning:** Resources are recommended based on selected interests.
+-**Mentor Directory:** Browse mentor profiles and filter by skills and availability.
+- **Mentorship Requests:** Submit requests with a topic and message.
+-**Learner Dashboard:** Track submitted mentorship requests and their status.
+- **Organiser Dashboard:** Review requests and update their status.
 
-\- \*\*Mentor Directory:\*\* Browse mentor profiles and filter by skills and availability.
+## Tech Stack
+- React
+- Vite
+- Tailwind CSS
+- React Router DOM
+- Lucide React
+- Browser localStorage for data persistence
 
-\- \*\*Mentorship Requests:\*\* Submit requests with a topic and message.
-
-\- \*\*Learner Dashboard:\*\* Track submitted mentorship requests and their status.
-
-\- \*\*Organiser Dashboard:\*\* Review requests and update their status.
-
-
-
-\## Tech Stack
-
-
-
-\- React
-
-\- Vite
-
-\- Tailwind CSS
-
-\- React Router DOM
-
-\- Lucide React
-
-\- Browser localStorage for data persistence
-
-
-
-\## Getting Started
-
-
-
-\### 1. Clone the repository
-
-
-
+## Getting Started
+### 1. Clone the repository
 ```bash
-
 git clone https://github.com/samriddhi687/task\_round.git
-
 cd task\_round
-
 ```
-
-
-
-\### 2. Install dependencies
-
-
-
+### 2. Install dependencies
 ```bash
-
 npm install
-
 ```
-
-
-
-\### 3. Start the development server
-
-
-
+### 3. Start the development server
 ```bash
-
 npm run dev
-
 ```
-
-
-
 Open the local URL displayed in the terminal.
 
 
